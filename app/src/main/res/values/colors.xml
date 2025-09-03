@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="KNET_DARKBLUE">#054273</color>=background
+    <color name="KNET_LIGHTBLUE">#1F82D1</color>=Card+Text
+    <color name="KNET_BLUE">#1574C3</color>
+    <color name="KNET_PURPLE">#9C27B0</color>=selected color
+    <color name="KNET_lightblue2">#24D5F0</color>=selected color
+    <color name="KNET_lightgrey">#CCCCCC</color>=selected color
+    <color name="KNET_WHITE">#FFFFFF</color>
+    <color name="lightgrey">#CCCCCC</color>
+
+</resources>

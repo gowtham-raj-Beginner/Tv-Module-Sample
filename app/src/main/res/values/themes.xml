@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.My_TV_Module" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
